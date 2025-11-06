@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Igreja Adventista do Sétimo Dia Central CDD</title>
+  <meta name="description" content="Site oficial - Igreja Adventista do Sétimo Dia Central CDD" />
+  <style>
+    :root{
+      --blue:#cfeefd; /* azul claro */
+      --blue-600:#4da6ff;
+      --text:#0b2540;
+      --muted:#6b7a8a;
+      --white:#ffffff;
+      --card-shadow: 0 6px 18px rgba(11,37,64,0.08);
+      scroll-behavior: smooth;
+      font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;color:var(--text);background:linear-gradient(180deg,var(--white),#f7fbff);-webkit-font-smoothing:antialiased;}
+    header{position:fixed;top:0;left:0;right:0;background:rgba(255,255,255,0.86);backdrop-filter:saturate(120%) blur(6px);border-bottom:1px solid #e9f2fb;z-index:1000;}
+    .container{max-width:1000px;margin:0 auto;padding:0 20px;}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:68px;}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
+    .brand svg{width:44px;height:44px;}
+    .brand h1{font-size:18px;margin:0}
+    nav ul{display:flex;gap:14px;list-style:none;margin:0;padding:0}
+    nav a{display:inline-block;padding:8px 10px;border-radius:8px;text-decoration:none;color:var(--text);font-weight:600}
+    nav a:hover{background:var(--blue)}
+    .hero{padding:120px 0 60px;display:flex;align-items:center;gap:40px}
+    .hero-left{flex:1}
+    .hero-right{flex:1;display:flex;align-items:center;justify-content:center}
+    .hero h2{font-size:28px;margin:0 0 8px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .cta{display:inline-block;background:var(--blue-600);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+    .card{background:white;padding:18px;border-radius:12px;box-shadow:var(--card-shadow);border:1px solid #f0f6fb}
+    section{padding:36px 0;border-top:1px solid #eef6fb}
+    h3{margin:0 0 12px}
+    .grid{display:grid;gap:16px}
+    .two{grid-template-columns:1fr 1fr}
+    .programs li{margin:8px 0;padding:8px 10px;border-radius:8px;background:linear-gradient(180deg,#fbfeff,#ffffff);border:1px solid #eef7ff}
+    .announcements .item{margin-bottom:10px;padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);border:1px solid #eef6fb}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+    .gallery .photo{height:120px;border-radius:10px;display:block;overflow:hidden;border:1px solid #e6f2fb;background:#eaf7ff;display:flex;align-items:center;justify-content:center}
+    .gallery img{width:100%;height:100%;object-fit:cover;display:block}
+    footer{padding:18px 0;text-align:center;color:var(--muted);font-size:14px}
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+    .whatsapp{display:inline-block;padding:8px 12px;border-radius:10px;background:#25D366;color:white;text-decoration:none;font-weight:700}
+    @media(max-width:800px){
+      .hero{flex-direction:column;text-align:center}
+      nav ul{display:none}
+      .nav{justify-content:space-between}
+    }
+    /* small helper */
+    .muted{color:var(--muted);font-size:14px}
+  </style>
+</head>
+<body>
+  <header role="banner">
+    <div class="container nav">
+      <a class="brand" href="#inicio" aria-label="Igreja Adventista do Sétimo Dia Central CDD">
+        <!-- Símbolo adventista estilizado (SVG) -->
+        <svg viewBox="0 0 64 64" aria-hidden="true" role="img">
+          <!-- chama -->
+          <path d="M32 6c-2.8 5.2-8 10-8 16 0 6 4 9 8 13 4-4 8-7 8-13 0-6-5.2-10.8-8-16z" fill="#4da6ff"/>
+          <!-- Bíblia (aberta) -->
+          <path d="M8 46c8-6 20-6 24-6s16 0 24 6v12H8V46z" fill="#fff" stroke="#4da6ff" stroke-width="1.6"/>
+          <!-- cruz discreta -->
+          <rect x="30" y="28" width="4" height="10" fill="#0b2540"/>
+          <rect x="27" y="33" width="10" height="3" fill="#0b2540"/>
+        </svg>
+        <div>
+          <h1>Igreja Adventista do Sétimo Dia Central CDD</h1>
+          <div class="muted">Proclamando Esperança e Preparando para a Volta de Jesus</div>
+        </div>
+      </a>
+
+      <nav role="navigation" aria-label="Menu principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#programas">Programas</a></li>
+          <li><a href="#anuncios">Anúncios</a></li>
+          <li><a href="#galeria">Listas</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="inicio" style="padding-top:18px;">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-left">
+        <div class="card">
+          <h2 id="hero-title">Bem-vindo à Igreja Adventista do Sétimo Dia Central CDD</h2>
+          <p>Somos uma comunidade comprometida com a Palavra de Deus, a oração e o serviço ao próximo. Junte-se a nós para louvor, estudo bíblico e comunhão.</p>
+          <p class="muted"><strong>Horários principais:</strong><br>
+            Escola Sabatina - Sábado, 9h • Culto Divino - Sábado, 10h45 - Domingo, 19h30 • Culto de Oração - Quarta, 19h30</p>
+          <a class="cta" href="#programas">Ver Programas</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <!-- espaço para imagem de capa - substitua a SVG pelo <img src="seuarquivo.jpg"> -->
+        <div class="card" style="width:100%;max-width:420px;text-align:center">
+          <svg width="100%" height="220" viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Foto da igreja">
+            <rect width="100%" height="100%" fill="#eaf7ff"/>
+            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="20" fill="#4da6ff" font-family="sans-serif"></text>
+          </svg>
+          <div class="muted" style="padding:12px"></div> <img src="igreja.jpg" alt="foto da igreja" width="300">
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" aria-labelledby="sobre-title">
+      <div class="card">
+        <h3 id="sobre-title">Sobre Nós</h3>
+        <p>
+          A Igreja Adventista do Sétimo Dia Central CDD é uma comunidade vibrante fundada para promover o amor de Cristo, o estudo bíblico e ações sociais. Nossa missão é compartilhar o evangelho, discipular pessoas e servir nossa cidade com programas que fortalecem lares e famílias.
+        </p>
+        <div class="grid two" style="margin-top:12px;">
+          <div>
+            <h4>Missão</h4>
+            <p class="muted">Conduzir pessoas a Jesus e prepará-las para a Sua volta, através do ensino bíblico, adoração e serviço cristão.</p>
+          </div>
+          <div>
+            <h4>Visão</h4>
+            <p class="muted">Ser uma igreja acolhedora e engajada na transformação da comunidade local, promovendo saúde, educação e esperança.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programas" aria-labelledby="programas-title">
+      <div class="card">
+        <h3 id="programas-title">Programas</h3>
+        <p class="muted">Programação fixa da nossa igreja — atualize conforme necessário.</p>
+        <ul class="programs" style="padding:0;margin-top:12px;">
+          <li><strong>Escola Sabatina</strong> — Sábado, 9h (estudo em classes)</li>
+          <li><strong>Culto Divino</strong> — Sábado, 10h45 (adoração e sermão)</li>
+          <li><strong>Ministério Infantil</strong> — Sábado, 10h45 (programação especial para crianças)</li>
+          <li><strong>Culto de Oração</strong> — Quarta-feira, 19h30</li>
+          <li><strong>Jovens (JA / Culto Jovem)</strong> — Sábado, 16h30</li>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="anuncios" aria-labelledby="anuncios-title">
+      <div class="card announcements">
+        <h3 id="anuncios-title">Anúncios</h3>
+        <div class="item">
+          <strong>Campanha de Missões</strong> — De 10 a 17 de dezembro. Participe dos estudos diários e ações na comunidade.
+        </div>
+        <div class="item">
+          <strong>Reunião de Obreiros</strong> — Próxima sexta, 19h. Encontro de voluntários e líderes.
+        </div>
+        <div class="item">
+          <strong>Batismo</strong> — Inscrições abertas para o próximo batismo em janeiro. Fale com o pastor.
+        </div>
+        <p class="muted" style="margin-top:8px">Dica: atualize os anúncios no arquivo HTML ou substitua por um sistema dinâmico posteriormente.</p>
+      </div>
+    </section>
+
+    <section id="galeria" aria-labelledby="galeria-title">
+      <h3 id="galeria-title">Escalas do Culto </h3>
+      <p class="muted">Clique em uma foto para abrir em tela cheia (substitua pelos seus arquivos em /fotos).</p>
+      <div class="gallery" style="margin-top:12px;">
+        <!-- placeholders - substitua os <div class="photo"> com <img src="fotos/evento1.jpg" alt="..."> -->
+        <a class="photo card" href="#" onclick="openImage(event)"><img src="operadores.jpeg" alt="operadores de som"></a>
+        <a class="photo card" href="#" onclick="openImage(event)"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><rect width='100%' height='100%' fill='%23eaf7ff'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='20' fill='%234da6ff'>Foto 2</text></svg>" alt="Foto 2"></a>
+        <a class="photo card" href="#" onclick="openImage(event)"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><rect width='100%' height='100%' fill='%23eaf7ff'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='20' fill='%234da6ff'>Foto 3</text></svg>" alt="Foto 3"></a>
+        <a class="photo card" href="#" onclick="openImage(event)"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><rect width='100%' height='100%' fill='%23eaf7ff'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='20' fill='%234da6ff'>Foto 4</text></svg>" alt="Foto 4"></a>
+      </div>
+    </section>
+
+    <section id="contato" aria-labelledby="contato-title">
+      <div class="card">
+        <h3 id="contato-title">Contato</h3>
+        <div class="grid two" style="align-items:start;">
+          <div>
+            <p><strong>Endereço:</strong><br>Rua Paraná n°10  - Boa Esperança, Curral de Dentro  - MG</p>
+            <p><strong>Telefone:</strong><br>(00) 9 0000-0000</p>
+            <p><strong>Horário de atendimento:</strong><br>Seg - Sex: 9h às 17h</p>
+            <p><strong>E-mail:</strong><br><a href="mailto:contato@iadcdd.org">contato@iadcdd.org</a></p>
+            <p style="margin-top:8px"><a class="whatsapp" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Abrir WhatsApp</a></p>
+          </div>
+          <div>
+            <h4>Mapa</h4>
+            <div class="card" style="height:160px;display:flex;align-items:center;justify-content:center">
+              <div class="muted">Insira o mapa do Google Maps aqui (iframe)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div style="margin:12px 0">© 2025 Igreja Adventista do Sétimo Dia Central CDD — Todos os direitos reservados.</div>
+        <div class="muted">Este site é um modelo simples. Para funcionalidades dinâmicas (formularios, agenda automática, etc.), considere hospedagem com CMS ou integração com Google Forms/Sheets.</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Smooth scroll fix for fixed header
+    (function(){
+      const offset = 70;
+      document.querySelectorAll('a[href^="#"]').forEach(a=>{
+        a.addEventListener('click',function(e){
+          const targetId = this.getAttribute('href').substring(1);
+          const el = document.getElementById(targetId);
+          if(el){
+            e.preventDefault();
+            const y = el.getBoundingClientRect().top + window.pageYOffset - offset;
+            window.scrollTo({top:y,behavior:'smooth'});
+          }
+        })
+      })
+    })();
+
+    // simple image open (lightbox)
+    function openImage(e){
+      e.preventDefault();
+      const img = e.currentTarget.querySelector('img');
+      if(!img) return;
+      const src = img.src;
+      const overlay = document.createElement('div');
+      overlay.style.position='fixed';
+      overlay.style.inset=0;
+      overlay.style.background='rgba(0,0,0,0.7)';
+      overlay.style.display='flex';
+      overlay.style.alignItems='center';
+      overlay.style.justifyContent='center';
+      overlay.style.zIndex=2000;
+      overlay.addEventListener('click',()=>document.body.removeChild(overlay));
+      const im = document.createElement('img');
+      im.src=src;
+      im.style.maxWidth='90%';
+      im.style.maxHeight='90%';
+      im.style.borderRadius='8px';
+      overlay.appendChild(im);
+      document.body.appendChild(overlay);
+    }
+  </script>
+</body>
+</html>
